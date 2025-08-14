@@ -1,0 +1,76 @@
+.unselectable {
+  user-select: none;
+}
+
+body {
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+main#quote-box {
+  max-width: 720px;
+  min-width: 680px;
+  height: 400px;
+  background-color: rgb(163, 220, 154);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+
+span#text {
+  color: white;
+  font-size: 2.5rem;
+  text-align: center;
+  font-weight: 500;
+  height: 160px;
+  display: flex;
+  place-items: center;
+}
+
+span#author {
+  text-align: right;
+  font-size: 1.35rem;
+  color: rgb(57, 62, 70);
+}
+
+span#author::before {
+  content: '- '
+}
+
+div.clickables {
+  display: flex;
+  justify-content: space-between;
+}
+
+a#tweet-quote {
+  width: 52px;
+  height: 52px;
+  background-color: white;
+  border-radius: 4px;
+  font-size: 2rem;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: rgb(163, 220, 154);
+}
+
+a#tweet-quote:hover,
+button#new-quote:hover {
+  background-color: aliceblue;
+}
+
+button#new-quote {
+  width: 208px;
+  height: 52px;
+  font-size: 1.35rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 4px;
+  color: rgb(163, 220, 154);
+  background-color: white;
+}
